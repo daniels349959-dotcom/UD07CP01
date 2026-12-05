@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.UD07CP01" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">#EEE8F4</item>
+        <item name="colorAccent">#6750A4</item>
+        <item name="android:windowBackground">#FAF7FC</item>
+        <item name="android:statusBarColor">#EEE8F4</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <style name="PantallaPeliculas">
+        <item name="android:background">?android:attr/windowBackground</item>
+    </style>
+
+    <style name="BarraPeliculas">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">?attr/actionBarSize</item>
+        <item name="android:background">?attr/colorPrimary</item>
+    </style>
+
+    <style name="BotonPelicula" parent="Widget.AppCompat.Button">
+        <item name="backgroundTint">?attr/colorAccent</item>
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+</resources>
